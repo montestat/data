@@ -6,7 +6,7 @@ SDG_GOAL: global_goals.11-title
 SDG_TARGET: global_targets.11-7-title
 SDG_INDICATOR: global_indicators.11-7-1-title
 methodology_national: metadata_texts.11-7-1-national-methodology
-DATA_SOURCE: metadata_texts.11-7-1-national-datasource
+DATA_SOURCE: ''
 COVERAGE: metadata_texts.11-7-1-national-disaggregation
 REC_USE_LIM: metadata_texts.11-7-1-national-comment
 COMPARABILITY: metadata_texts.11-7-1-national-deviation

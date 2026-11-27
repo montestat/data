@@ -1,4 +1,4 @@
-﻿computation_units: data.million_kw
+﻿computation_units: data.watts_per_capita
 data_non_statistical: false
 data_show_map: false
 data_start_values: []
@@ -10,7 +10,7 @@ indicator_name: global_indicators.7-b-1-title
 indicator_number: '7.b.1'
 national_geographical_coverage: custom.country_name
 precision:
-  - unit: data.million_kw
+  - unit: data.watts_per_capita
   - decimals: 2
 reporting_status: complete
 standalone: false

@@ -1,4 +1,4 @@
-﻿computation_units: data.per_100000_population
+﻿computation_units: data.per_1000000_population
 data_non_statistical: false
 data_show_map: false
 data_start_values: []
@@ -10,7 +10,7 @@ indicator_name: global_indicators.3-6-1-title
 indicator_number: '3.6.1'
 national_geographical_coverage: custom.country_name
 precision:
-  - unit: data.per_100000_population
+  - unit: data.per_1000000_population
   - decimals: 2
 reporting_status: complete
 standalone: false

@@ -12,5 +12,5 @@ national_geographical_coverage: custom.country_name
 precision:
   - unit: data.percent_of_aged_20-64
   - decimals: 2
-reporting_status: complete
+reporting_status: notstarted
 standalone: false

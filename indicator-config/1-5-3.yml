@@ -14,5 +14,5 @@ precision:
   - decimals: 2
 reporting_status: complete
 standalone: false
-data_footnote: data.institution_footnote
+data_footnote: ''
 auto_progress_calculation: true

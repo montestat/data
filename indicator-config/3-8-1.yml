@@ -12,3 +12,4 @@ reporting_status: complete
 standalone: false
 tags:
   - custom.national
+computation_units: data.index

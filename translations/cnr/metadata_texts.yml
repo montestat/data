@@ -371,7 +371,7 @@
 1-4-1-national-introductioncomment: ""
 2-2-1-global-methodology: ""
 2-2-1-national-methodology: ""
-2-2-1-national-datasource: 'UNECE (nacionalna serija); MICS 2018 i MICS 2025–2026 (Uprava za statistiku/UNICEF) za Crnu Goru i romska naselja'
+2-2-1-national-datasource: 'MICS 2018 i MICS 2025–2026 (Uprava za statistiku/UNICEF) za Crnu Goru i romska naselja'
 2-2-1-national-disaggregation: ""
 2-2-1-national-comment: ""
 2-2-1-national-deviation: ""
@@ -401,7 +401,7 @@
 7-1-2-national-methodology: 'Procenat stanovništva koji se primarno oslanja na čista goriva i tehnologiju na nivou domaćinstva. Indikator se izračunava kao broj ljudi koji koristi čista goriva i tehnologije radi kuvanja, grijanja i osvjetljenja i dijeli se sa ukupnim brojem stanovnika koji kuvaju, griju se, i koriste osvjetljenje i taj broj je izražen u procentima. U Crnoj Gori izvor podataka za ovaj indikator daje MICS istraživanje, dok je sam obračun obavio CEED Consulting doo (Centar za preduzetništvo i ekonomski razvoj).'
 7-1-2-national-datasource: 'MICS'
 7-1-2-national-disaggregation: ""
-7-1-2-national-comment: 'Indikator uveden od strane MORT/Sekretarijat Nacionalnog savjeta za ORKPIUOP, 2019. godine. Istraživanje i proračun sproveo CEED Consulting doo (Centar za preduzetništvo i ekonomski razvoj).'
+7-1-2-national-comment: ""
 7-1-2-national-deviation: ""
 7-1-2-national-introductioncomment: ""
 10-3-1-global-methodology: ""
