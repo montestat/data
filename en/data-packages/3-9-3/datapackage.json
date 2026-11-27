@@ -20,24 +20,11 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "per 1000 population",
+                "per 100 000 population",
                 ""
               ]
             },
             "title": "Units"
-          },
-          {
-            "name": "Sex",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Both sexes",
-                "Female",
-                "Male",
-                ""
-              ]
-            },
-            "title": "Sex"
           },
           {
             "name": "Value",

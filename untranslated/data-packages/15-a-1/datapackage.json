@@ -19,7 +19,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "millions_constant_usd_2020",
+                "millions_constant_usd_2024",
                 ""
               ]
             }

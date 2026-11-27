@@ -31,9 +31,9 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Udio majki sa novorođenčadima koje primaju porodiljsku novčanu naknadu",
                 "Udio stanovništva iznad zakonske starosne dobi za penziju koje prima penziju",
                 "Udio nezaposlenih koji primaju novčanu naknadu za nezaposlene",
+                "Udio majki sa novorođenčadima koje primaju porodiljsku novčanu naknadu",
                 "Udio stanovništva sa teškim invaliditetom koje prima invalidninu",
                 "Udio stanovništva obuhvaćenog najmanje jednim davanjem socijalne zaštite",
                 ""

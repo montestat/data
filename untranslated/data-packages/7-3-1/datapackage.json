@@ -19,7 +19,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "total",
+                "mj_per_usd_ppp_2021",
                 ""
               ]
             }

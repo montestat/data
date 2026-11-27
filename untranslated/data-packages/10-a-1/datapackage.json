@@ -25,21 +25,6 @@
             }
           },
           {
-            "name": "Category",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "AGR",
-                "IND",
-                "CLO",
-                "TEX",
-                "ALP",
-                "ARM",
-                ""
-              ]
-            }
-          },
-          {
             "name": "Value",
             "type": "number"
           }

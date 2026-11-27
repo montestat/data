@@ -19,7 +19,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "points",
+                "%",
                 ""
               ]
             }
@@ -30,33 +30,9 @@
             "constraints": {
               "enum": [
                 "basel_convention",
-                "rotterdam_convention",
-                "stockholm_convention",
                 "montreal_convention",
-                "minamata_convention",
-                ""
-              ]
-            }
-          },
-          {
-            "name": "Category",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "basel_convention_1",
-                "basel_convention_2",
-                "basel_convention_3",
-                "basel_convention_4",
-                "basel_convention_5",
-                "rotterdam_convention_1",
-                "rotterdam_convention_2",
-                "stockholm_convention_1",
-                "stockholm_convention_2",
-                "stockholm_convention_3",
-                "montreal_convention_1",
-                "montreal_convention_2",
-                "minamata_convention_1",
-                "minamata_convention_2",
+                "stockholm_convention",
+                "rotterdam_convention",
                 ""
               ]
             }

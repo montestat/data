@@ -20,7 +20,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "na 100 000 ljudi",
+                "na 1 000 000 ljudi",
                 ""
               ]
             },

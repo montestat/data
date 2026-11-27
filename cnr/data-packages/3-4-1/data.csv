@@ -1,16 +1,5 @@
-Year,Units,Pol,Value
-2000,procenat,Muškarci,30.5
-2000,procenat,Oba pola,24.8
-2000,procenat,FEMale,19.3
-2005,procenat,FEMale,19.0
-2005,procenat,Muškarci,32.9
-2005,procenat,Oba pola,25.8
-2010,procenat,Oba pola,23.6
-2010,procenat,FEMale,17.9
-2010,procenat,Muškarci,29.7
-2015,procenat,Oba pola,22.8
-2015,procenat,FEMale,16.7
-2015,procenat,Muškarci,29.0
-2019,procenat,FEMale,16.0
-2019,procenat,Muškarci,28.6
-2019,procenat,Oba pola,22.3
+Year,Units,Value
+2015,procenat,20.6
+2019,procenat,20.9
+2020,procenat,21.4
+2021,procenat,18.0

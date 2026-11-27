@@ -12,8 +12,19 @@
         "fields": [
           {
             "name": "Year",
-            "type": "number",
+            "type": "integer",
             "title": "Year"
+          },
+          {
+            "name": "Units",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "millions of constant 2024 USD",
+                ""
+              ]
+            },
+            "title": "Units"
           },
           {
             "name": "Value",

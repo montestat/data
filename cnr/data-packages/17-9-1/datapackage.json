@@ -20,7 +20,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "miliona dolara (2017)",
+                "miliona dolara (2024)",
                 ""
               ]
             },

@@ -31,14 +31,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Share of population using clean fuels and technologies",
-                "Share of population using clean fuels and technologies for cooking",
-                "Share of population using clean fuels and technologies for heating",
-                "Share of population using clean fuels and technologies for lighting",
-                "Share of population using clean fuels and technologies for cooking, heating and lighting",
-                "Rural",
                 "All area",
-                "Urban",
                 ""
               ]
             },
@@ -46,7 +39,7 @@
           },
           {
             "name": "Value",
-            "type": "number",
+            "type": "integer",
             "title": "Value"
           }
         ]

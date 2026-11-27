@@ -12,39 +12,12 @@
         "fields": [
           {
             "name": "Year",
-            "type": "integer",
+            "type": "number",
             "title": "Godina"
           },
           {
-            "name": "Units",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "miliona dolara",
-                ""
-              ]
-            },
-            "title": "Jedinica"
-          },
-          {
-            "name": "Category",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "ukupno",
-                "Hidroelektrane",
-                "Upravljanje otpadom/odlaganje",
-                "Očuvanje vodnih resursa (uključujući prikupljanje podataka)",
-                "Vodovod i kanalizacija - veliki sistemi",
-                "Vlada",
-                ""
-              ]
-            },
-            "title": "Kategorija"
-          },
-          {
             "name": "Value",
-            "type": "integer",
+            "type": "number",
             "title": "Vrijednost"
           }
         ]

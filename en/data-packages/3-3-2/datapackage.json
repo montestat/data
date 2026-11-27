@@ -20,7 +20,6 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "total infected",
                 "per 100 000 population",
                 ""
               ]
@@ -29,7 +28,7 @@
           },
           {
             "name": "Value",
-            "type": "number",
+            "type": "integer",
             "title": "Value"
           }
         ]

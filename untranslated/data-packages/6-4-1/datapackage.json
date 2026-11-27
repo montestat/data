@@ -19,7 +19,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "%",
+                "usd_per_m3",
                 ""
               ]
             }

@@ -31,9 +31,10 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "at least 2G",
                 "at least 3G",
                 "at least 4G",
+                "at least 2G",
+                "at least 5G",
                 ""
               ]
             },

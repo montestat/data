@@ -12,30 +12,8 @@
         "fields": [
           {
             "name": "Year",
-            "type": "integer",
+            "type": "number",
             "title": "Godina"
-          },
-          {
-            "name": "Units",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "procenat stanovništva starosti 20-64 godine",
-                ""
-              ]
-            },
-            "title": "Jedinica"
-          },
-          {
-            "name": "Category",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Neaktivno stanovništvo zbog obaveza njege",
-                ""
-              ]
-            },
-            "title": "Kategorija"
           },
           {
             "name": "Value",

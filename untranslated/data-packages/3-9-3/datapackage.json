@@ -19,19 +19,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "per_1000_population",
-                ""
-              ]
-            }
-          },
-          {
-            "name": "Sex",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "BOTHSEX",
-                "FEMALE",
-                "MALE",
+                "per_100000_population",
                 ""
               ]
             }

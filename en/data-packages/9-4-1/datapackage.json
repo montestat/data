@@ -32,8 +32,8 @@
             "constraints": {
               "enum": [
                 "Carbon dioxide emissions from fuel combustion, millions of tonnes",
-                "Carbon dioxide emissions per unit of GDP, kg of CO2 per constant 2010 USD",
-                "Carbon dioxide emissions per unit of manufacturing value added, kg of CO2 per constant 2010 USD",
+                "Carbon dioxide emissions per unit of GDP, kg of CO2 per constant 2021 USD",
+                "Carbon dioxide emissions per unit of manufacturing value added, kg of CO2 per constant 2015 USD",
                 ""
               ]
             },

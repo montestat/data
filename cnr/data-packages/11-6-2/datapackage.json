@@ -20,8 +20,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "PM 10",
-                "PM 2.5",
+                "mikrograma po kubnom metru",
                 ""
               ]
             },
@@ -32,14 +31,11 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Podgorica UT",
-                "Bar UB",
-                "Nikšić UB",
-                "Pljevlja UB",
-                "Podgorica UB",
-                "Kotor",
-                "Bijelo Polje",
-                "Tivat UB",
+                "Sve lokacije",
+                "Gradsko",
+                "Ruralno",
+                "Gradovi",
+                "Manji gradovi i polugusto naseljena područja",
                 ""
               ]
             },

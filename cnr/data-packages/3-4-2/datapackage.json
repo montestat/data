@@ -32,8 +32,6 @@
             "constraints": {
               "enum": [
                 "Oba pola",
-                "Žene",
-                "Muškarci",
                 ""
               ]
             },

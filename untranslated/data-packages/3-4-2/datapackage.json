@@ -30,8 +30,6 @@
             "constraints": {
               "enum": [
                 "Bothsex",
-                "Female",
-                "Male",
                 ""
               ]
             }

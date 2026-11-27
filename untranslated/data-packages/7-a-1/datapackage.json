@@ -12,34 +12,7 @@
         "fields": [
           {
             "name": "Year",
-            "type": "integer"
-          },
-          {
-            "name": "Units",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "millions_constant_usd_2020",
-                ""
-              ]
-            }
-          },
-          {
-            "name": "Category",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "MARINE",
-                "HYDROPOWER",
-                "BIOENERGY",
-                "ALL",
-                "WIND",
-                "SOLAR",
-                "MULTIPLE",
-                "GEOTHERMAL",
-                ""
-              ]
-            }
+            "type": "number"
           },
           {
             "name": "Value",

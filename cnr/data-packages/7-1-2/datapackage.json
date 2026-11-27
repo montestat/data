@@ -31,14 +31,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Udio stanovništva koja koriste čista goriva i tehnologije",
-                "Udio stanovništva koje koristi čista goriva i tehnologije za kuvanje",
-                "Udio stanovništva koje koristi čista goriva i tehnologije za grijanje",
-                "Udio stanovništva koja koriste čista goriva i tehnologije za osvjetljenje",
-                "Udio stanovništva koja koriste čista goriva i tehnologije za kuvanje, grijanje i osvjetljenje",
-                "Ruralno",
                 "Sve lokacije",
-                "Gradsko",
                 ""
               ]
             },
@@ -46,7 +39,7 @@
           },
           {
             "name": "Value",
-            "type": "number",
+            "type": "integer",
             "title": "Vrijednost"
           }
         ]

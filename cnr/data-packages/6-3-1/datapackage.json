@@ -31,9 +31,6 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "obračunski indikator za domaćinstva",
-                "obračunski indikator za industriju",
-                "obračunski indikator ukupno",
                 "udio bezbjedno tretiranih tokova kućne otpadne vode",
                 ""
               ]

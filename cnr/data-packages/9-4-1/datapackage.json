@@ -32,8 +32,8 @@
             "constraints": {
               "enum": [
                 "Emisija ugljen-dioksida iz sagorijevanja goriva, milioni tona",
-                "Emisije ugljen-dioksida po jedinici BDP-a, kg CO2 po konstanti 2010 USD",
-                "Emisije ugljen-dioksida po jedinici dodate vrijednosti proizvodnje, kg CO2 po konstanti 2010 USD",
+                "Emisije ugljen-dioksida po jedinici BDP-a, kg CO2 po konstantnom USD iz 2021",
+                "Emisije ugljen-dioksida po jedinici dodate vrijednosti proizvodnje, kg CO2 po konstantnom USD iz 2015",
                 ""
               ]
             },

@@ -20,7 +20,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "bodovi",
+                "procenat",
                 ""
               ]
             },
@@ -32,38 +32,13 @@
             "constraints": {
               "enum": [
                 "Baselska konvencija",
-                "Roterdamska konvencija",
-                "Stokholmska konvencija",
                 "Montrealski protokol",
-                "Minamata konvencija",
+                "Stokholmska konvencija",
+                "Roterdamska konvencija",
                 ""
               ]
             },
             "title": "Konvencija"
-          },
-          {
-            "name": "Category",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Označavanje kontakt osobe i jednu ili više nadležnih organa",
-                "Podnošenje godišnjih nacionalnih izvještaja tokom izvještajnog perioda",
-                "basel_convention_3",
-                "basel_convention_4",
-                "basel_convention_5",
-                "Označavanje nadležnih nacionalnih organa i zvanične kontakt tačke",
-                "Podnošenje import odgovora tokom izvještajnog perioda (0.2 boda po import odgovoru)",
-                "Označavanje zvanične kontakt tačke i nacionalne ključne tačke",
-                "Podnošenje nacionalnog plana implementacije",
-                "Podnošenje revidiranog nacionalnog plana/planova implementacije koji se odnose na usvojene izmjene i dopune od strane Konferencije stranaka u izvještajnom periodu (1 bod po revidiranom i ažuriranom planu)",
-                "Usklađenost sa zahtjevima za izvještavanje za proizvodnju i potrošnju ozonskog oštećenja suspstance prema članu 7 Montrealskog protokola",
-                "Podnošenje informacija o licencnim sistemima prema članu 4B Montrealskog protokola",
-                "Označavanje nacionalne ključne tačke (član 17)",
-                "Podnošenje nacionalnog izvještaja (član 21)",
-                ""
-              ]
-            },
-            "title": "Kategorija"
           },
           {
             "name": "Value",

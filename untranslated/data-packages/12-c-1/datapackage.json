@@ -20,13 +20,14 @@
             "constraints": {
               "enum": [
                 "%",
+                "usd_per_capita",
                 ""
               ]
             }
           },
           {
             "name": "Value",
-            "type": "integer"
+            "type": "number"
           }
         ]
       }

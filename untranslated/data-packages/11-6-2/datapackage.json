@@ -19,8 +19,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "pm10",
-                "pm2.5",
+                "micrograms_per_m3",
                 ""
               ]
             }
@@ -30,14 +29,11 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Podgorica UT",
-                "Bar UB",
-                "Niksic UB",
-                "Pljevlja UB",
-                "Podgorica UB",
-                "Kotor",
-                "Bijelo Polje",
-                "Tivat UB",
+                "allarea",
+                "urban",
+                "rural",
+                "city",
+                "towns_semi_dense",
                 ""
               ]
             }

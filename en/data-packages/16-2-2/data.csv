@@ -1,8 +1,8 @@
 Year,Units,Sex,Age,Type of exploitation,Value
-2012,count,,,,9.0
-2017,count,,,,10.0
-2018,count,,,,12.0
-2020,count,,,,52.0
+2012,number,,,,9.0
+2017,number,,,,10.0
+2018,number,,,,12.0
+2020,number,,,,52.0
 2025,per 100 000 population,,,,6.89
 2025,per 100 000 population,Female,,,3.36
 2025,per 100 000 population,Male,,,3.53
@@ -13,3 +13,7 @@ Year,Units,Sex,Age,Type of exploitation,Value
 2025,per 100 000 population,,,labour exploitation,1.6
 2025,per 100 000 population,,,sexual exploitation,0.64
 2025,per 100 000 population,,,forced/arranged marriage,0.16
+2021,number,,,,5.0
+2022,number,,,,16.0
+2023,number,,,,18.0
+2024,number,,,,28.0

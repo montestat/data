@@ -20,7 +20,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "ukupno",
+                "MJ po dolaru BDP-a (PPP, stalne cijene 2021)",
                 ""
               ]
             },

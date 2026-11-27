@@ -7,7 +7,7 @@
       "scheme": "file",
       "format": "csv",
       "hashing": "md5",
-      "encoding": "utf-8",
+      "encoding": "cp949",
       "schema": {
         "fields": [
           {
@@ -20,36 +20,11 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "ukupno",
+                "procenat",
                 ""
               ]
             },
             "title": "Jedinica"
-          },
-          {
-            "name": "Age",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "razredi 2/3",
-                "osnovna škola",
-                "niže srednje obrazovanje",
-                ""
-              ]
-            },
-            "title": "Starost"
-          },
-          {
-            "name": "Sex",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Žene",
-                "Muškarci",
-                ""
-              ]
-            },
-            "title": "Pol"
           },
           {
             "name": "Category",
@@ -65,7 +40,7 @@
           },
           {
             "name": "Value",
-            "type": "integer",
+            "type": "number",
             "title": "Vrijednost"
           }
         ]

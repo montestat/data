@@ -19,7 +19,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "per_100000_population",
+                "per_1000000_population",
                 ""
               ]
             }

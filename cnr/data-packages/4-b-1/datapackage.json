@@ -12,30 +12,8 @@
         "fields": [
           {
             "name": "Year",
-            "type": "integer",
+            "type": "number",
             "title": "Godina"
-          },
-          {
-            "name": "Units",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "miliona dolara (2021)",
-                ""
-              ]
-            },
-            "title": "Jedinica"
-          },
-          {
-            "name": "Category",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Ukupni zvanični tokovi za stipendije, po zemljama primateljima",
-                ""
-              ]
-            },
-            "title": "Kategorija"
           },
           {
             "name": "Value",

@@ -31,9 +31,6 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "calculation indicator for households",
-                "calculation indicator for industry",
-                "calculation indicator total",
                 "proportion of safely treated domestic wastewater flows",
                 ""
               ]

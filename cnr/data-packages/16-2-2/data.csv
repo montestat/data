@@ -1,8 +1,8 @@
 Year,Units,Pol,Starost,Oblik eksploatacije,Value
-2012,count,,,,9.0
-2017,count,,,,10.0
-2018,count,,,,12.0
-2020,count,,,,52.0
+2012,broj,,,,9.0
+2017,broj,,,,10.0
+2018,broj,,,,12.0
+2020,broj,,,,52.0
 2025,na 100 000 ljudi,,,,6.89
 2025,na 100 000 ljudi,Žene,,,3.36
 2025,na 100 000 ljudi,Muškarci,,,3.53
@@ -13,3 +13,7 @@ Year,Units,Pol,Starost,Oblik eksploatacije,Value
 2025,na 100 000 ljudi,,,radna eksploatacija,1.6
 2025,na 100 000 ljudi,,,seksualna eksploatacija,0.64
 2025,na 100 000 ljudi,,,ugovoreni brak,0.16
+2021,broj,,,,5.0
+2022,broj,,,,16.0
+2023,broj,,,,18.0
+2024,broj,,,,28.0

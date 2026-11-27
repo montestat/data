@@ -20,24 +20,11 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "na 1000 ljudi",
+                "na 100 000 ljudi",
                 ""
               ]
             },
             "title": "Jedinica"
-          },
-          {
-            "name": "Sex",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Oba pola",
-                "Žene",
-                "Muškarci",
-                ""
-              ]
-            },
-            "title": "Pol"
           },
           {
             "name": "Value",

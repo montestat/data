@@ -27,22 +27,6 @@
             "title": "Jedinica"
           },
           {
-            "name": "Category",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "AGR",
-                "IND",
-                "CLO",
-                "TEX",
-                "ALP",
-                "ARM",
-                ""
-              ]
-            },
-            "title": "Kategorija"
-          },
-          {
             "name": "Value",
             "type": "number",
             "title": "Vrijednost"
