@@ -12,5 +12,5 @@ national_geographical_coverage: custom.country_name
 precision:
   - unit: data.millions_constant_usd_2020
   - decimals: 2
-reporting_status: complete
+reporting_status: notstarted
 standalone: false

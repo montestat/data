@@ -6,7 +6,7 @@ SDG_GOAL: global_goals.6-title
 SDG_TARGET: global_targets.6-1-title
 SDG_INDICATOR: global_indicators.6-1-1-title
 methodology_national: ''
-DATA_SOURCE: 'UNECE: https://w3.unece.org/SDG/'
+DATA_SOURCE: 'UNECE: https://w3.unece.org/SDG/; MICS 2025–2026 (Monstat/UNICEF)'
 COVERAGE: ''
 REC_USE_LIM: metadata_texts.6-1-1-national-comment
 COMPARABILITY: ''
@@ -14,3 +14,5 @@ methodology_start_date: ''
 indicator_introduction_plan: ''
 source_active_1: true
 source_organisation_1: sources.UNECE
+source_active_2: true
+source_organisation_2: sources.MICS

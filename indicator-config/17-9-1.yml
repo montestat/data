@@ -1,4 +1,4 @@
-﻿computation_units: data.millions_constant_usd_2017
+﻿computation_units: data.millions_constant_usd_2024
 data_non_statistical: false
 data_show_map: false
 data_start_values: []
@@ -10,7 +10,7 @@ indicator_name: global_indicators.17-9-1-title
 indicator_number: '17.9.1'
 national_geographical_coverage: custom.country_name
 precision:
-  - unit: data.millions_constant_usd_2017
+  - unit: data.millions_constant_usd_2024
   - decimals: 2
 reporting_status: complete
 standalone: false

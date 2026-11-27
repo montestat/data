@@ -1,4 +1,4 @@
-﻿computation_units: data.total
+﻿computation_units: data.mj_per_usd_ppp_2021
 data_non_statistical: false
 data_show_map: false
 data_start_values: []
@@ -10,7 +10,7 @@ indicator_name: global_indicators.7-3-1-title
 indicator_number: '7.3.3'
 national_geographical_coverage: custom.country_name
 precision:
-  - unit: data.total
+  - unit: data.mj_per_usd_ppp_2021
   - decimals: 2
 reporting_status: complete
 standalone: false

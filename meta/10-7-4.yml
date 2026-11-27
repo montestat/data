@@ -6,7 +6,7 @@ SDG_GOAL: global_goals.10-title
 SDG_TARGET: global_targets.10-7-title
 SDG_INDICATOR: global_indicators.10-7-4-title
 methodology_national: ''
-DATA_SOURCE: 'UNECE: https://w3.unece.org/SDG/'
+DATA_SOURCE: ''
 COVERAGE: ''
 REC_USE_LIM: metadata_texts.10-7-4-national-comment
 COMPARABILITY: ''

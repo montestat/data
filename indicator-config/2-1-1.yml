@@ -12,7 +12,7 @@ national_geographical_coverage: custom.country_name
 precision:
   - unit: percentage
   - decimals: 2
-reporting_status: complete
+reporting_status: notstarted
 standalone: false
 data_footnote: data.institution_footnote
 
