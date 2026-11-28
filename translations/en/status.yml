@@ -22,3 +22,8 @@ progress_not_available: Not available
 progress_challenges_remain: Challenges remain
 progress_approaching_target: Approaching target
 progress_target_achieved: Target achieved
+deterioration: Deterioration
+limited_progress: Limited progress
+moderate_progress: Moderate progress
+substantial_progress: Substantial progress
+target_achieved: Target achieved
