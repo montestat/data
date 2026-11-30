@@ -14,3 +14,5 @@ methodology_start_date: ''
 indicator_introduction_plan: metadata_texts.9-5-1-national-introductioncomment
 source_active_1: true
 source_organisation_1: sources.Monstat
+source_active_2: true
+source_organisation_2: sources.MinEducationScience
