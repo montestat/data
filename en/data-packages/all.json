@@ -878,68 +878,6 @@
             "title": "Units"
           },
           {
-            "name": "Administrative head",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "1.0",
-                "2.0",
-                "3.0",
-                "4.0",
-                "5.0",
-                "6.0",
-                "7.0",
-                "8.0",
-                "9.0",
-                "10.0",
-                ""
-              ]
-            },
-            "title": "Administrative head"
-          },
-          {
-            "name": "Summary sheet 1",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "aggregate outturn (PI-1)",
-                "composition (PI-2) variance",
-                "contingency share of budget",
-                ""
-              ]
-            },
-            "title": "Summary - Calculation Sheet for Dimensions PI-1.1, PI-2.1 and PI-2.3"
-          },
-          {
-            "name": "Economic head",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Compensation of employees",
-                "Use of goods and services",
-                "Consumption of fixed capital",
-                "Interest",
-                "Subsidies",
-                "Grants",
-                "Social benefits",
-                "Other expenses",
-                ""
-              ]
-            },
-            "title": "Economic head"
-          },
-          {
-            "name": "Summary sheet 2",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "composition variance",
-                ""
-              ]
-            },
-            "title": "Summary - Calculation Sheet for Expenditure by Economic Classification Variance PI-2.2"
-          },
-          {
             "name": "Category",
             "type": "string",
             "constraints": {
@@ -1409,52 +1347,6 @@
         ]
       },
       "title": "(a) Number of commercial bank branches per 100,000 adults and (b) number of automated teller machines (ATMs) per 100,000 adults"
-    },
-    {
-      "path": "4-a-1/data.csv",
-      "name": "4-a-1",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Year"
-          },
-          {
-            "name": "Units",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "percent",
-                ""
-              ]
-            },
-            "title": "Units"
-          },
-          {
-            "name": "Category",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Proportion of primary schools with access to computers for pedagogical purposes",
-                ""
-              ]
-            },
-            "title": "Category"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Value"
-          }
-        ]
-      },
-      "title": "Proportion of schools offering basic services, by type of service"
     },
     {
       "path": "17-3-2/data.csv",
@@ -2210,41 +2102,6 @@
         ]
       },
       "title": "Participation rate in organized learning (one year before the official primary entry age), by sex"
-    },
-    {
-      "path": "3-b-2/data.csv",
-      "name": "3-b-2",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Year"
-          },
-          {
-            "name": "Units",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "millions USD (2021)",
-                ""
-              ]
-            },
-            "title": "Units"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Value"
-          }
-        ]
-      },
-      "title": "Total net official development assistance to medical research and basic health sectors"
     },
     {
       "path": "6-3-2/data.csv",
@@ -7152,6 +7009,30 @@
       "title": "Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months, by age and place of occurrence"
     },
     {
+      "path": "3-b-2/data.csv",
+      "name": "3-b-2",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "number",
+            "title": "Year"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Value"
+          }
+        ]
+      },
+      "title": "Total net official development assistance to medical research and basic health sectors"
+    },
+    {
       "path": "17-17-1/data.csv",
       "name": "17-17-1",
       "profile": "tabular-data-resource",
@@ -7342,6 +7223,30 @@
         ]
       },
       "title": "Proportion of the population who have experienced a dispute in the past two years and who accessed a formal or informal dispute resolution mechanism, by type of mechanism"
+    },
+    {
+      "path": "4-a-1/data.csv",
+      "name": "4-a-1",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "number",
+            "title": "Year"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Value"
+          }
+        ]
+      },
+      "title": "Proportion of schools offering basic services, by type of service"
     },
     {
       "path": "14-3-1/data.csv",
